@@ -2,6 +2,19 @@
 # Use https://weblate.rob006.net/projects/flarum2/fof-moderator-warnings/pt/ for translation.
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
+core:
+  email:
+    notification:
+      types:
+        warning: 'Advertências que recebo da moderação'
+flarum-audit:
+  lib:
+    browser:
+      warning:
+        created: 'Advertiu {username}'
+        deleted: 'Eliminou permanentemente a advertência de {username}'
+        hidden: 'Removeu a advertência de {username}'
+        restored: 'Restaurou a advertência de {username}'
 fof-moderator-warnings:
   admin:
     permissions:
@@ -26,6 +39,8 @@ fof-moderator-warnings:
       warning_button: 'Avisar utilizador'
     settings:
       warning_notification_label: 'Um moderador avisou-me'
+    user:
+      warnings: Advertências
     validation:
       invalid_strike_count: 'O número de avisos deve ser um número inteiro entre 0 e 5.'
       public_comment_required: 'Deve fornecer um comentário público.'
@@ -39,9 +54,15 @@ fof-moderator-warnings:
       warnings: '{strikes, plural, one {Avisos de Moderador: # Strike recebidos} other {Avisos de Moderador: # Strikes recebidos}}'
       warnings_no_strikes: 'Avisos de moderador: Não recebeu penalizações'
     warning_list_item:
+      linked_post: 'Publicação Associado'
+      list_item_heading: '{strikes, plural, one {# strike, {time}} other {# advertências, {time}}}'
+      list_item_heading_hidden: '{strikes, plural, one {# strike, {time} (removida)} other {# advertências, {time} (removida)}}'
       private_comment: 'Moderador-Comentários visiveis'
       public_comment: Aviso
     warning_modal:
       confirmation_message: 'O seu aviso foi guardado. Atualize a página para o ver.'
       heading: 'Avisar <strong>{username}</strong>'
+      private_comment_heading: 'Porque é que <strong>{username}</strong> está a receber estas advertências? Estes comentários ficarão visíveis APENAS para outros moderadores.'
       public_comment_heading: 'Porque é que <strong>{username}</strong> merece estes avisos? Estes comentários serão visíveis para o utilizador e moderadores.'
+      strikes_heading: 'Quantos advertências devem ser aplicados?'
+      submit_button: 'Guardar advertência'

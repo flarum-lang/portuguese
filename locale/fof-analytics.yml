@@ -30,3 +30,16 @@ fof-analytics:
         email: 'Rastrear por email'
         none: 'Não rastrear'
         username: 'Rastrear por Nome de Utilizador'
+  forum:
+    consent:
+      cookies:
+        ga: 'Distingue as visitas, para que visitas repetidas não contem como novas pessoas.'
+        gat: 'Limita a frequência de envio de dados ao Google.'
+        gid: 'Distingue as visitas, mantido por 24 horas.'
+        matomo_sessid: 'Mantém a sua sessão do Matomo enquanto está a ser gravada.'
+        pk_cvar: 'Armazena detalhes personalizados sobre a visita atual.'
+        pk_hsr: 'Regista a visita atual para mapas de calor e gravação de sessão.'
+        pk_id: 'Distingue as visitas, para que visitas repetidas não contem como novas pessoas.'
+        pk_ref: 'Regista como chegou ao sítio.'
+        pk_ses: 'Acompanha a visita atual, mantido por 30 minutos.'
+        utm: 'Cookies antigos do Google Analytics que registam como chegou ao sítio.'

@@ -20,6 +20,7 @@ fof-moderator-notes:
       created_text: '{username} criou esta nota em {date}'
       delete: Apagar
       dismiss_button: Feito
+      filter_by_me: 'Apenas notas que criei'
       input_heading: 'Colocar as notas para <strong>{username}</strong>, (é suportada markdown)'
       noNotes: 'Parece que não ha notas aqui.'
       submit_button: 'Gravar a nota'

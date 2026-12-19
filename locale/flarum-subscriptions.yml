@@ -5,6 +5,10 @@
 flarum-subscriptions:
   email:
     new_post:
+      html:
+        body: "{poster_display_name} acabou de publicar numa discussão que segue: [{title}]({url}).\n\nNão receberá mais notificações sobre esta discussão até estar em dia.\n"
+      plain:
+        body: "{poster_display_name} acabou de publicar numa discussão que segue: {title}.\n\nPara ver a nova atividade, consulte a ligação a seguir:\n{url}\n\n---\n\n{content}\n\n---\n\nNão receberá mais notificações sobre esta discussão até estar em dia.\n"
       subject: '[Nova publicação] {title}'
   forum:
     badge:
@@ -21,6 +25,7 @@ flarum-subscriptions:
     notifications:
       new_post_text: '{username} publicou'
     settings:
+      follow_after_create_label: 'Seguir automaticamente as discussões que eu criar'
       follow_after_reply_label: 'Seguir automaticamente discussões às quais responda'
       notify_for_all_posts_label: 'Notificar sobre cada nova publicação e não só sobre a ultima numa discussão'
       notify_new_post_label: 'Alguém publica numa discussão que estou a seguir'
@@ -34,6 +39,12 @@ flarum-subscriptions:
       not_following_text: 'Ser notificado apenas quando @mencionado.'
       notify_alert_tooltip: 'Receber uma notificação no fórum quando existirem novas publicações'
       notify_email_tooltip: 'Receber um email quando existirem novas publicações'
+  lib:
+    gambits:
+      discussions:
+        subscription:
+          following_key: seguidas
+          ignoring_key: ignoradas
   ref:
     follow: Seguir
     following: 'A seguir'

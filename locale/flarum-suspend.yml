@@ -2,23 +2,57 @@
 # Use https://weblate.rob006.net/projects/flarum2/flarum-suspend/pt/ for translation.
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
+flarum-audit:
+  lib:
+    browser:
+      user:
+        suspended: 'Suspendeu {username} até {until}'
+        unsuspended: 'Removeu a suspensão de {username}'
 flarum-suspend:
   admin:
     permissions:
       suspend_users_label: 'Suspender utilizadores'
+  email:
+    no_reason_given: 'Nenhum motivo foi dado para esta suspensão.'
+    suspended:
+      html:
+        body: 'Foi suspenso de {forumTitle} pelo seguinte motivo:'
+      plain:
+        body: "Foi suspenso pelo seguinte motivo:\n\n---\n{suspension_message}\n---\n"
+      subject: 'A sua conta foi suspensa'
+    unsuspended:
+      html:
+        body: 'A sua suspensão foi removida. Pode voltar a [{forumTitle}]({forum_url}) quando quiser.'
+      plain:
+        body: "A sua suspensão foi levantada. Pode voltar ao fórum através da seguinte ligação:\n\n{forum_url}\n"
+      subject: 'A sua suspensão foi removida'
   forum:
     notifications:
+      user_suspended_indefinite_text: 'Foi suspenso indefinidamente'
       user_suspended_text: 'Você foi suspenso por {timeReadable}'
       user_unsuspended_text: 'Você deixou de estar suspenso'
     suspend_user:
+      display_message: 'Mensagem apresentada ao utilizador'
       indefinitely_label: 'Suspenso indefinidamente'
       limited_time_days_text: ' dias'
       limited_time_label: 'Suspenso por tempo limitado...'
       not_suspended_label: 'Não suspenso'
+      placeholder_optional: Opcional
+      reason: 'Motivo da suspensão'
       status_heading: 'Situação da Suspensão'
       submit_button: '=> core.ref.save_changes'
       title: 'Suspender {username}'
+    suspension_info:
+      dismiss_button: Dispensar
+      indefinite: 'Esta é uma suspensão indefinida'
+      limited: 'Esta suspensão estará em vigor até {date}'
+      title: 'Esta conta está suspensa'
     user_badge:
       suspended_tooltip: Suspenso
     user_controls:
       suspend_button: Suspender
+  lib:
+    gambits:
+      users:
+        suspended:
+          key: suspenso

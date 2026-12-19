@@ -2,10 +2,22 @@
 # Use https://weblate.rob006.net/projects/flarum2/flarum-sticky/pt/ for translation.
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
+flarum-audit:
+  lib:
+    browser:
+      discussion:
+        stickied: 'Fixou a discussão {discussion}'
+        unstickied: 'Desafixou a discussão {discussion}'
 flarum-sticky:
   admin:
     permissions:
       sticky_discussions_label: 'Discussões fixadas'
+    settings:
+      enable_display_excerpt: 'Mostrar um excerto da primeira publicação quando uma discussão fixada não foi lida'
+      only_sticky_unread_discussions_help: 'Na página Todas as Discussões, discussões fixadas não lidas vão para o topo, enquanto as fixadas e lidas seguem a ordem normal.'
+      only_sticky_unread_discussions_label: 'Fixar apenas discussões não lidas'
+      pin_sticky_on_all_discussions_help: 'Quando ativado (predefinição), as discussões fixadas ficam no topo da página Todas as Discussões. Quando desativado, elas aparecem na posição natural, pela atividade mais recente. As páginas de etiquetas sempre mantêm as discussões fixadas no topo, independentemente desta definição.'
+      pin_sticky_on_all_discussions_label: 'Manter discussões fixadas no topo da página Todas as Discussões'
   forum:
     badge:
       sticky_tooltip: '=> flarum-sticky.ref.sticky'
@@ -15,5 +27,10 @@ flarum-sticky:
     post_stream:
       discussion_stickied_text: '{username} destacou a discussão {time}.'
       discussion_unstickied_text: '{username} retirou o destaque da discussão {time}.'
+  lib:
+    gambits:
+      discussions:
+        sticky:
+          key: fixada
   ref:
     sticky: Fixada

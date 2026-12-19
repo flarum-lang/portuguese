@@ -2,7 +2,109 @@
 # Use https://weblate.rob006.net/projects/flarum2/fof-username-request/pt/ for translation.
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
+core:
+  email:
+    notification:
+      types:
+        usernameRequestApproved: 'Aprovação de pedidos de alteração do meu nome de utilizador'
+        usernameRequestRejected: 'Rejeição de pedidos de alteração do meu nome de utilizador'
+flarum-audit:
+  lib:
+    browser:
+      user:
+        nickname_request_approved: 'Aprovou a alteração do alcunha de {username} de {old_nickname} para {new_nickname}'
+        nickname_request_rejected: 'Rejeitou a alteração do alcunha de {username}'
+        nickname_requested: 'Pediu o novo alcunha {new_nickname} para o utilizador {username}'
+        username_request_approved: 'Aprovou a alteração do nome de utilizador de {username} de {old_username} para {new_username}'
+        username_request_rejected: 'Rejeitou a alteração do nome de utilizador de {username}'
+        username_requested: 'Pediu o novo nome de utilizador {new_username} para o utilizador {username}'
 fof-username-request:
   admin:
     permissions:
+      moderate_requests: 'Aprovar pedidos de alteração de nome de utilizador/alcunha'
       request_nickname: 'Pedir alteração do nickname'
+      request_username: 'Pedir alteração de nome de utilizador'
+  email:
+    body:
+      approved: "O seu pedido para alterar o seu nome de utilizador para \"{new_username}\" foi aprovado por {actor_display_name}.\n\nAgora pode entrar com o seu novo nome de utilizador: {login_url}\n"
+      noReasonProvided: 'Nenhum motivo informado.'
+      rejected: "O seu pedido para alterar o seu nome de utilizador de \"{old_username}\" para \"{requested_username}\" foi rejeitado por {actor_display_name}.\n\nMotivo: {reason}\n"
+    subject:
+      approved: '{display_name} aprovou a alteração do seu nome de utilizador para {requested_username}'
+      rejected: '{display_name} rejeitou a alteração do seu nome de utilizador para {requested_username}'
+  forum:
+    nickname_modals:
+      action:
+        approval_label: Aprovar
+        decision_title: Decisão
+        help_text: 'Verifique se o pedido de alteração de alcunha respeita as regras do fórum.'
+        name: '{name} pediu a alteração do alcunha para "{requestedName}"'
+        reason_title: 'Motivo da Rejeição'
+        rejected_label: Rejeitar
+        submit_button: Enviar
+        success: 'Decisão enviada.'
+        title: '=> fof-username-request.ref.nickname_change_request'
+      request:
+        confirmation_message: 'O seu pedido de alteração de alcunha foi enviado e aguarda aprovação.'
+        current_request: 'Já pediu a alteração da sua alcunha para "{name}". Pode atualizar ou eliminar o pedido.'
+        delete_button: 'Eliminar Pedido'
+        deleted: 'Pedido de alcunha eliminada.'
+        dismiss_button: '=> core.ref.okay'
+        submit_button: 'Enviar Pedido'
+        title: 'Pedir Alteração de Alcunha'
+      results:
+        approved: 'O seu pedido de alteração de alcunha foi aprovado'
+        dismiss_button: '=> core.ref.okay'
+        new_name: 'Seu alcunha foi alterado com sucesso para: {name}'
+        reason: 'Motivo da rejeição: <i>"{reason}"</i>.'
+        rejected: 'O seu pedido de alteração de alcunha foi rejeitado'
+        resubmit: 'Agora pode enviar um novo pedido de alteração de alcunha nas definições da conta, se quiser.'
+        title: 'Pedido de Alteração de Alcunha'
+    pending_requests:
+      empty_text: 'Nenhuma pedido de alteração de nome encontrada.'
+      group_label: Pedidos
+      nickname_exerpt: 'Alcunha pedido: {requestedName}'
+      nickname_item_text: '{name} pediu uma alteração de alcunha'
+      title: '=> fof-username-request.ref.name_change_requests'
+      tooltip: '=> fof-username-request.ref.name_change_requests'
+      username_exerpt: 'Nome de utilizador pedido: {requestedName}'
+      username_item_text: '{name} pediu uma alteração de nome de utilizador'
+    settings:
+      nickname_request_button: 'Alterar pseudónimo'
+      username_request_button: 'Alterar Nome de Utilizador'
+    user:
+      name_history_link: 'Histórico de Nomes'
+    username_modals:
+      action:
+        approval_label: Aprovar
+        decision_title: Decisão
+        help_text: 'Verifique se o pedido de alteração de nome de utilizador respeita as regras do fórum.'
+        name: '{name} pediu a alteração do nome de utilizador para "{requestedName}"'
+        reason_title: 'Motivo da Rejeição'
+        rejected_label: Rejeitar
+        submit_button: Enviar
+        success: 'Decisão enviada.'
+        title: '=> fof-username-request.ref.username_change_request'
+      request:
+        confirmation_message: 'O seu pedido de alteração de nome de utilizador foi enviado e aguarda aprovação.'
+        current_request: 'Já pediu a alteração do seu nome de utilizador para "{name}". Pode atualizar ou eliminar o pedido.'
+        delete_button: 'Eliminar Pedido'
+        deleted: 'Pedido de nome de utilizador eliminada.'
+        dismiss_button: '=> core.ref.okay'
+        submit_button: 'Enviar Pedido'
+        title: 'Pedir Alteração de Nome de Utilizador'
+      results:
+        approved: 'O seu pedido de alteração de nome de utilizador foi aprovado'
+        dismiss_button: '=> core.ref.okay'
+        new_name: 'Seu nome de utilizador foi alterado com sucesso para: {name}'
+        reason: 'Motivo da rejeição: <i>"{reason}"</i>.'
+        rejected: 'O seu pedido de alteração de nome de utilizador foi rejeitado'
+        resubmit: 'Agora pode enviar um novo pedido de alteração de nome de utilizador nas definições da conta, se quiser.'
+        title: 'Pedido de Alteração de Nome de Utilizador'
+  ref:
+    name_change_request: 'Pedido de Alteração de Nome'
+    name_change_requests: 'Pedidos de Alteração de Nome'
+    nickname_change_request: 'Pedido de Alteração de Alcunha'
+    nickname_change_requests: 'Pedidos de Alteração de Alcunha'
+    username_change_request: 'Pedido de Alteração de Nome de Utilizador'
+    username_change_requests: 'Pedidos de Alteração de Nome de Utilizador'

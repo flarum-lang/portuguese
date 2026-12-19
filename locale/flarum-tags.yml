@@ -2,12 +2,28 @@
 # Use https://weblate.rob006.net/projects/flarum2/flarum-tags/pt/ for translation.
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
+flarum-audit:
+  lib:
+    browser:
+      discussion:
+        tagged: 'Atualizou as etiquetas de {discussion} de {old_tags} para {new_tags}'
+      tag:
+        created: 'Criou a etiqueta {tag}'
+        deleted: 'Eliminou a etiqueta {tag}'
+        updated: 'Atualizou a etiqueta {tag}'
 flarum-tags:
   admin:
     basics:
+      slug_driver_options:
+        default: Predefinido
+        id_with_slug: 'ID com slug'
       tags_label: '=> flarum-tags.ref.tags'
     edit_tag:
       color_label: '=> core.ref.color'
+      default_sort_label: 'Ordenação predefinida'
+      default_sort_none: 'Usar a opção predefinida do fórum'
+      default_sort_text: 'Como as discussões desta etiqueta são ordenadas quando alguém chega sem escolher uma ordenação.'
+      default_sort_unavailable: '{sort} (já não está disponível)'
       delete_tag_button: 'Apagar Tag'
       delete_tag_confirmation: 'Tem certeza que deseja apagar esta tag? As discussões da tag NÃO serão apagadas.'
       description_label: Descrição
@@ -53,6 +69,10 @@ flarum-tags:
       title: 'Escolha Tags para Sua Discussão'
     composer_discussion:
       choose_tags_link: '=> flarum-tags.ref.choose_tags'
+    deck:
+      column_label: Etiqueta
+      tag_label: Etiqueta
+      tag_placeholder: 'Pesquisar uma etiqueta'
     discussion_controls:
       edit_tags_button: 'Editar Tags'
     header:
@@ -70,6 +90,11 @@ flarum-tags:
       meta_description_text: 'Todas as discussões com a tag {tag}'
   lib:
     deleted_tag_text: Apagada
+    gambits:
+      discussions:
+        tag:
+          hint: 'nome de uma etiqueta, lista de nomes separada por vírgulas, ou "untagged"'
+          key: etiqueta
     tag_selection_modal:
       bypass_requirements: 'Ultrapassar Tag necessária'
       choose_primary_placeholder: '{count, plural, one {Escolhe a Tag primária} other {Escolhe # Tags primarias}}'

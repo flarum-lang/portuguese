@@ -2,6 +2,20 @@
 # Use https://weblate.rob006.net/projects/flarum2/fof-polls/pt/ for translation.
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
+flarum-audit:
+  lib:
+    browser:
+      poll:
+        created: 'Criou a sondagem {title}'
+        deleted: 'Eliminou a sondagem {title}'
+        published: 'Publicou a sondagem {title}'
+        unpublished: 'Despublicou a sondagem {title}'
+        updated: 'Atualizou a sondagem {title}'
+        voted: 'Votou na sondagem {title}'
+      poll_group:
+        created: 'Criou o grupo de sondagens {name}'
+        deleted: 'Eliminou o grupo de sondagens {name}'
+        updated: 'Atualizou o grupo de sondagens {name}'
 fof-polls:
   admin:
     permissions:
@@ -18,6 +32,11 @@ fof-polls:
       view_results_without_voting: 'Visualizar resultados sem votar'
       vote: 'Votar nas sondagens'
     settings:
+      discussion_polls:
+        heading: 'Sondagens de Discussão'
+        help: 'Essas definições controlam as sondagens anexadas a publicações de discussões.'
+      enable_discussion_polls: 'Ativar sondagens de discussão'
+      enable_discussion_polls_help: 'Quando ativado, os utilizadores podem criar sondagens em publicações de discussões. Desative se quiser usar apenas sondagens globais.'
       enable_global_polls: 'Ativar sondagens globais'
       enable_global_polls_help: 'As sondagens globais não são referentes a uma publicação específica e podem ser acedidas através de uma página de sondagens dedicada.'
       enabled_poll_groups: 'Ativar grupos de sondagens'
@@ -30,6 +49,12 @@ fof-polls:
         help: 'Estas definições controlam a funcionalidade de sondagens globais.'
       image:
         heading: 'Definições de Imagem'
+        help: 'Configure os limites de carregamento e as dimensões das imagens. As imagens são convertidas automaticamente para WebP e variantes responsivas são geradas.'
+      image_dimensions_help: 'As dimensões base das imagens armazenadas. Variantes HiDPI (@2x, @3x) são geradas automaticamente quando a imagem original é grande o bastante.'
+      image_height: 'Redimensionar altura da imagem (px)'
+      image_width: 'Redimensionar largura da imagem (px)'
+      max_image_upload_size: 'Tamanho máximo de carregamento de imagem (KB)'
+      max_image_upload_size_help: 'O tamanho máximo de ficheiro para carregamento de imagens, em kilobytes. As imagens são convertidas automaticamente para WebP e redimensionadas após o carregamento, pelo que o tamanho final armazenado costuma ser bastante menor. O valor predefinido é 10240 KB (10 MB).'
       max_options: 'Máximo número de opções por sondagem'
       options_color_blend: 'Cor do texto com mistura de cores nas opções da sondagem'
       options_color_blend_help: 'Utilize esta opção para misturar cores e fazer com que as opções da sondagem sejam mais legíveis. Desativar se esta função causar problemas com a aparência do fórum, reduzindo a legibilidade.'
@@ -38,10 +63,20 @@ fof-polls:
     compose:
       add_title: 'Adicionar uma sondagem'
       continue_editing: 'Continuar a editar'
+      draft_saved: 'Rascunho guardado'
       edit_title: 'Editar sondagem'
       polls_manager: 'Gestor de sondagens'
       polls_preview: 'Visualizar sondagem'
+      publish: Publicar
+      save_as_draft: 'Guardar como rascunho'
+      schedule: Agendar
+      schedule_datetime_label: 'Publicar em'
+      schedule_publication: 'Agendar publicação'
+      schedule_publication_edit: 'Editar publicação agendada'
+      schedule_submit: Agendar
+      submit: Enviar
       success: 'A sondagem foi guardada com sucesso.'
+      update_draft: 'Atualizar rascunho'
     composer_discussion:
       add_poll: '=> fof-polls.forum.moderation.add'
       edit_poll: '=> fof-polls.forum.moderation.edit'
@@ -53,9 +88,11 @@ fof-polls:
       add_title: 'Adicionar sondagem'
       allow_change_vote_label: 'Permitir aos utilizadores alterar o seu voto'
       allow_multiple_votes_label: 'Permitir que os utilizadores votem em múltiplas opções'
+      date_clear: 'Limpar data final'
       date_placeholder: 'Data de fim da sondagem (opcional)'
       delete: '=> core.ref.delete'
       edit_title: 'Editar sondagem'
+      empty_answers: '{count, plural, one {# resposta está vazia — preencha-a ou remova-a.} other {# respostas estão vazias — preencha-as ou remova-as.}}'
       error: '=> core.lib.error.generic_message'
       hide_votes_label: 'Ocultar votações até que a sondagem termine'
       hide_votes_label_help: 'O utilizador que iniciou a sondagem poderá sempre visualizar os votos.'
@@ -73,16 +110,19 @@ fof-polls:
         alt_label: 'Texto alternativo da imagem'
         help: 'Envie uma imagem para ser exibida junto à sondagem (opcional).'
         label: 'Imagem da sondagem'
+        url_deprecated: 'Esta sondagem usa um endereço URL de imagem externa. Os endereços URL externos estão obsoletos e serão removidos numa versão futura. Reenvie a imagem utilizando o botão de carregamento.'
       poll_option_image:
         help: 'Envie uma imagem para ser exibida junto da resposta da sondagem (opcional).'
         label: 'Imagem de uma resposta da sondagem'
       public_poll_label: 'Permitir aos utilizadores visualizar quem votou'
       question_placeholder: Pergunta
+      settings_label: Votação
       submit: Enviar
       subtitle_placeholder: 'Subtítulo/Descrição (opcional)'
       tooltip:
         options:
           add-button: 'Adicionar resposta'
+          remove-button: 'Remover Resposta'
     moderation:
       add: 'Adicionar sondagem'
       delete: 'Remover sondagem'
@@ -96,15 +136,29 @@ fof-polls:
     poll:
       cannot_change_vote: 'Não podes alterar o teu voto após votares.'
       cannot_start_poll_button: 'Não foi possível iniciar a sondagem'
+      draft_label: Rascunho
+      scheduled_error_tooltip: 'Esta publicação agendada falhou. Abra a sondagem para ver o motivo.'
+      scheduled_label: 'Agendada para {date}'
       start_poll_button: 'Iniciar sondagem global'
       submit_button: Votar
       total_votes: '{count, plural, one {# voto foi realizado} other {# votos foram realizados}}'
     poll_controls:
+      cancel_schedule_label: 'Cancelar publicação agendada'
+      cancel_schedule_success: 'Publicação agendada cancelada.'
       delete_confirmation: 'Tem a certeza que seja apagar esta sondagem?'
       delete_error_message: 'Ocorreu algo enquanto se tentava apagar a sondagem.'
       delete_label: '=> core.ref.delete'
       delete_success_message: 'A sondagem foi apagada com sucesso.'
       edit_label: '=> core.ref.edit'
+      edit_schedule_publish_label: 'Editar publicação agendada'
+      publish_label: 'Publicar agora'
+      publish_success: 'Sondagem publicada.'
+      schedule_publish_label: 'Agendar publicação'
+      toggle_dropdown_accessible_label: 'Alternar menu de controlos da sondagem'
+      unpublish_confirmation: 'Voltar esta sondagem para rascunho? Ela sairá da vitrine.'
+      unpublish_error_has_votes: 'Já não é possível retirar esta sondagem de publicação porque tem votos. Elimine-a.'
+      unpublish_label: 'Voltar para rascunho'
+      unpublish_success: 'Sondagem movida para rascunho.'
       view_label: '=> core.ref.view'
     poll_ended: 'Esta sondagem terminou.'
     poll_form:
@@ -115,7 +169,10 @@ fof-polls:
         add_title: 'Adicionar grupo de sondagens'
         delete: 'Apagar grupo de sondagens'
         edit_title: 'Editar grupo de sondagens'
+        error: 'Ocorreu um erro ao guardar o grupo de sondagens, contacte um administrador.'
         groups_manager: 'Gestor de grupos de sondagens'
+        name_label: Nome
+        name_required: 'Um grupo de sondagens precisa de um nome.'
         save_changes: '=> core.ref.save_changes'
         success: 'O grupo de sondagens foi guardado com sucesso.'
         view_group: 'Visualizar grupo de sondagens'
@@ -140,6 +197,17 @@ fof-polls:
     polls_list:
       empty_text: 'Parece que não existem sondagens a decorrer na comunidade.'
       load_more_button: '=> core.ref.load_more'
+      sort_dropdown:
+        least_voted: 'Menos Votadas'
+        most_voted: 'Mais Votadas'
+        newest: 'Mais novas'
+        oldest: 'Mais antigas'
+        sort_dropdown:
+          default: '=> fof-polls.forum.polls_list.sort_dropdown.newest'
+      status_filter:
+        all: Todas
+        draft: Rascunhos
+        published: Publicadas
     polls_page:
       title: Sondagens
     public_poll: 'Visualizar votantes'

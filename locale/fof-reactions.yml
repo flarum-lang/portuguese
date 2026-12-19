@@ -2,6 +2,17 @@
 # Use https://weblate.rob006.net/projects/flarum2/fof-reactions/pt/ for translation.
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
+flarum-audit:
+  lib:
+    browser:
+      fof-reactions:
+        post_reaction_removed: 'Removeu a reação {reaction} de {username} em {post}, de {postuser}, na discussão {discussion}'
+        post_reactions_removed: 'Removeu {count, plural, one {# reação {reaction}} other {# reações {reaction}}} em {post}, de {postuser}, na discussão {discussion}'
+        reaction_created: 'Criou a reação {reaction}'
+        reaction_deleted: 'Eliminou a reação {reaction}'
+        reaction_disabled: 'Desativou a reação {reaction}'
+        reaction_enabled: 'Ativou a reação {reaction}'
+        reaction_updated: 'Alterou {key} da reação {reaction} de {old_value} para {new_value}'
 fof-reactions:
   admin:
     page:
@@ -17,7 +28,17 @@ fof-reactions:
         help: 'Se acabaste de atualizar a extensão, as tuas reações precisam de ser convertidas. Se acabaste de instalar a extensão, podes ignorar esta mensagem.'
       reactions:
         Helptext: 'Indica o nome (identificador) do emoji ou do ícone font-awesome e seleciona o tipo que pretendes.'
+        add_reaction_button: 'Adicionar reação'
+        add_reaction_label: 'Adicionar uma nova reação'
         delete_confirmation: 'Tens a certeza de que queres eliminar esta reação? Esta ação não pode ser anulada.'
+        delete_reaction_button: 'Eliminar reação'
+        header:
+          action: Ação
+          display: 'Texto de Exibição'
+          enabled: Ativado
+          identifier: 'Identificador do Ícone/Emoji'
+          preview: Pré-visualização
+          type: Tipo
         help:
           display: Mostrar
           identifier: Identificador
@@ -51,11 +72,20 @@ fof-reactions:
     mod_item: 'Ver Reações'
     modal:
       anonymous_count: '{count, plural, one {# utilizador anónimo} other {# utilizadores anónimos}}'
+      confirm_remove_all_reaction_type: 'Tem a certeza de que pretende remover todas as reações {reaction} deste publicação? Esta ação não pode ser desfeita.'
+      confirm_remove_user_reaction: 'Tem a certeza de que pretende remover a reação {reaction} de {username} deste publicação? Esta ação não pode ser desfeita.'
+      load_more: 'Carregar mais'
       no_reactions: 'Ainda não há reações'
+      others_count: '+ {count, plural, one {# outro} other {# outros}}'
+      remove_all_reaction_type: 'Remover todas as reações {reaction}'
+      remove_user_reaction: 'Remover reação'
       title: Reações
     notification: '{username} reagiu com {reaction} à tua publicação'
     react_button_label: Reagir
+    reacted_with_label: '{count, plural, one {{reaction} (# reação)} other {{reaction} (# reações)}}'
     reacting-own-post: 'Não podes reagir à tua própria publicação'
+    reaction_button_label: 'Reagir com {reaction}'
     settings:
       notify_post_reacted_label: 'Alguém reagiu a uma das minhas publicações'
+    unreact_button_label: 'Remover reação'
     warning: 'A tua reação foi convertida'

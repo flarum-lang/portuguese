@@ -2,16 +2,27 @@
 # Use https://weblate.rob006.net/projects/flarum2/fof-split/pt/ for translation.
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
+flarum-audit:
+  lib:
+    browser:
+      discussion:
+        split_away: 'Dividiu {post_count} publicações de {discussion} para {new_discussion}'
+        split_into: 'Dividiu {post_count} publicações para a nova discussão {discussion}'
 fof-split:
   admin:
     permissions:
       split_discussion_label: 'Separar mensagens de discussões'
+  api:
+    errors:
+      end_before_start: 'A separação tem de terminar na publicação inicial da seleção ou numa publicação posterior.'
+      first_post: 'A publicação inicial de uma discussão não pode ser separada.'
   forum:
     modal:
       new_discussion_label: 'Indicar o título da nova discussão'
       submit_button: Separar
       title: 'Separar a discussão'
     post:
+      was_split_from: '{count, plural, one {# publicação foi separada de {target}.} other {# publicações foram separadas de {target}.}}'
       was_split_to: '{count, plural, one {{count} publicação foi separada para {target}.} other {{count} publicações foram separadas para {target}.}}'
     split:
       cancel: 'Cancelar a separação'

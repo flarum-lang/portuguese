@@ -2,8 +2,16 @@
 # Use https://weblate.rob006.net/projects/flarum2/flarum-nicknames/pt/ for translation.
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
+flarum-audit:
+  lib:
+    browser:
+      user:
+        nickname_changed: 'Alterou o alcunha de {username} de {old_nickname} para {new_nickname}'
 flarum-nicknames:
   admin:
+    basics:
+      display_name_driver_options:
+        nickname: Pseudónimo
     permissions:
       edit_own_nickname_label: 'Editar o próprio pseudónimo'
     settings:

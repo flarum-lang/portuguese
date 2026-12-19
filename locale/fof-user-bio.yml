@@ -2,7 +2,27 @@
 # Use https://weblate.rob006.net/projects/flarum2/fof-user-bio/pt/ for translation.
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
+flarum-audit:
+  lib:
+    browser:
+      user:
+        bio_changed: 'Editou a bio de {username}'
 fof-user-bio:
   admin:
     permission:
+      editAny: 'Editar qualquer bio'
       editOwn: 'Editar a sua própria biografia'
+      view: 'Ver bio'
+    setting:
+      allowFormatting: 'Permitir formatação na bio'
+      allowFormatting_help: 'Por design, esta formatação é separada da formatação de publicações. Se as extensões BBCode e/ou Markdown estiverem ativadas, elas estarão disponíveis para formatar a bio. Imagens e embeds não são permitidos. Extensões que estendem o formatador do Flarum devem adicionar *explicitamente* suporte ao formatador da bio.'
+      bioLimit: 'Limite de caracteres da bio'
+      maxLines: 'Máximo de linhas apresentadas por vez'
+  forum:
+    profile:
+      cancel_button: Cancelar
+      cancel_confirm: 'Tem a certeza de que pretende cancelar a edição da sua biografia? As alterações serão perdidas.'
+      edit_bio_label: 'Editar bio'
+      save_button: Guardar
+    userbioPlaceholder: 'Escreva algo sobre si'
+    userbioPlaceholderOtherUser: 'Escreva uma bio para {username}'
