@@ -13,7 +13,7 @@ CHANGELOG
 
 **Added support for new extensions**:
 
-* [`acpl/mobile-tab`](https://github.com/android-com-pl/mobile-tab) (100% complete)
+* [`acpl/mobile-tab`](https://github.com/android-com-pl/mobile-tab) (95% complete)
 * [`dashzeveg/flarum-ads-manager`](https://github.com/dashzeveg/flarum-ads-manager) (100% complete)
 * [`ernestdefoe/velvet-rope`](https://github.com/ernestdefoe/velvet-rope) (100% complete)
 * [`flarum/audit`](https://github.com/flarum/audit) (91% complete)
@@ -35,7 +35,7 @@ CHANGELOG
 * [`fof/pages`](https://github.com/FriendsOfFlarum/pages) (97% complete)
 * [`fof/pwa`](https://github.com/FriendsOfFlarum/pwa) (86% complete)
 * [`fof/secure-https`](https://github.com/FriendsOfFlarum/secure-https) (33% complete)
-* [`fof/seo`](https://github.com/FriendsOfFlarum/seo) (100% complete)
+* [`fof/seo`](https://github.com/FriendsOfFlarum/seo) (79% complete)
 * [`fof/share-social`](https://github.com/FriendsOfFlarum/share-social) (100% complete)
 * [`fof/signature`](https://github.com/FriendsOfFlarum/signature) (100% complete)
 * [`huseyinfiliz/flarum-diff`](https://github.com/huseyinfiliz/flarum-diff) (100% complete)
@@ -68,7 +68,7 @@ CHANGELOG
 * [`fof/polls`](https://github.com/FriendsOfFlarum/polls) (59 added, 100% complete)
 * [`fof/profile-image-crop`](https://github.com/FriendsOfFlarum/profile-image-crop) (7 added, 100% complete)
 * [`fof/pwned-passwords`](https://github.com/FriendsOfFlarum/pwned-passwords) (3 added, 100% complete)
-* [`fof/reactions`](https://github.com/FriendsOfFlarum/reactions) (25 added, 100% complete)
+* [`fof/reactions`](https://github.com/FriendsOfFlarum/reactions) (25 added, 95% complete)
 * [`fof/sitemap`](https://github.com/FriendsOfFlarum/sitemap) (17 added, 37% complete)
 * [`fof/split`](https://github.com/FriendsOfFlarum/split) (5 added, 100% complete)
 * [`fof/terms`](https://github.com/FriendsOfFlarum/terms) (48 added, 100% complete)
