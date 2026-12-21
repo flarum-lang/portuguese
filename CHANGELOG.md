@@ -33,7 +33,7 @@ CHANGELOG
 * [`fof/merge-discussions`](https://github.com/FriendsOfFlarum/merge-discussions) (100% complete)
 * [`fof/move-posts`](https://github.com/FriendsOfFlarum/move-posts) (100% complete)
 * [`fof/pages`](https://github.com/FriendsOfFlarum/pages) (97% complete)
-* [`fof/pwa`](https://github.com/FriendsOfFlarum/pwa) (90% complete)
+* [`fof/pwa`](https://github.com/FriendsOfFlarum/pwa) (86% complete)
 * [`fof/secure-https`](https://github.com/FriendsOfFlarum/secure-https) (33% complete)
 * [`fof/seo`](https://github.com/FriendsOfFlarum/seo) (100% complete)
 * [`fof/share-social`](https://github.com/FriendsOfFlarum/share-social) (100% complete)
@@ -49,7 +49,7 @@ CHANGELOG
 **Updated translations for extensions**:
 
 * [`flarum/approval`](https://github.com/flarum/approval) (2 added, 100% complete)
-* [`flarum/extension-manager`](https://github.com/flarum/extension-manager) (127 added, 19% complete)
+* [`flarum/extension-manager`](https://github.com/flarum/extension-manager) (127 added, 7% complete)
 * [`flarum/flags`](https://github.com/flarum/flags) (3 added, 96% complete)
 * [`flarum/gdpr`](https://github.com/flarum/gdpr) (91 added, 89% complete)
 * [`flarum/lock`](https://github.com/flarum/lock) (3 added, 100% complete)
@@ -58,7 +58,7 @@ CHANGELOG
 * [`flarum/sticky`](https://github.com/flarum/sticky) (8 added, 78% complete)
 * [`flarum/subscriptions`](https://github.com/flarum/subscriptions) (5 added, 87% complete)
 * [`flarum/suspend`](https://github.com/flarum/suspend) (18 added, 100% complete)
-* [`flarum/tags`](https://github.com/flarum/tags) (15 added, 90% complete)
+* [`flarum/tags`](https://github.com/flarum/tags) (15 added, 89% complete)
 * [`fof/analytics`](https://github.com/FriendsOfFlarum/analytics) (10 added, 100% complete)
 * [`fof/byobu`](https://github.com/FriendsOfFlarum/byobu) (33 added, 98% complete)
 * [`fof/follow-tags`](https://github.com/FriendsOfFlarum/follow-tags) (46 added, 100% complete)
@@ -74,7 +74,7 @@ CHANGELOG
 * [`fof/terms`](https://github.com/FriendsOfFlarum/terms) (48 added, 100% complete)
 * [`fof/upload`](https://github.com/FriendsOfFlarum/upload) (236 added, 99% complete)
 * [`fof/user-bio`](https://github.com/FriendsOfFlarum/user-bio) (13 added, 100% complete)
-* [`fof/username-request`](https://github.com/FriendsOfFlarum/username-request) (78 added, 100% complete)
+* [`fof/username-request`](https://github.com/FriendsOfFlarum/username-request) (78 added, 91% complete)
 * [`fof/webhooks`](https://github.com/FriendsOfFlarum/webhooks) (78 added, 100% complete)
 
 
