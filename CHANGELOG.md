@@ -69,7 +69,7 @@ CHANGELOG
 * [`fof/profile-image-crop`](https://github.com/FriendsOfFlarum/profile-image-crop) (7 added, 100% complete)
 * [`fof/pwned-passwords`](https://github.com/FriendsOfFlarum/pwned-passwords) (3 added, 100% complete)
 * [`fof/reactions`](https://github.com/FriendsOfFlarum/reactions) (25 added, 100% complete)
-* [`fof/sitemap`](https://github.com/FriendsOfFlarum/sitemap) (17 added, 100% complete)
+* [`fof/sitemap`](https://github.com/FriendsOfFlarum/sitemap) (17 added, 37% complete)
 * [`fof/split`](https://github.com/FriendsOfFlarum/split) (5 added, 100% complete)
 * [`fof/terms`](https://github.com/FriendsOfFlarum/terms) (48 added, 100% complete)
 * [`fof/upload`](https://github.com/FriendsOfFlarum/upload) (236 added, 99% complete)
