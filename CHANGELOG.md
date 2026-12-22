@@ -18,7 +18,7 @@ CHANGELOG
 * [`ernestdefoe/velvet-rope`](https://github.com/ernestdefoe/velvet-rope) (100% complete)
 * [`flarum/audit`](https://github.com/flarum/audit) (91% complete)
 * [`flarum/realtime`](https://github.com/flarum/realtime) (77% complete)
-* [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (88% complete)
+* [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (84% complete)
 * [`fof/ban-ips`](https://github.com/FriendsOfFlarum/ban-ips) (98% complete)
 * [`fof/default-group`](https://github.com/FriendsOfFlarum/default-group) (100% complete)
 * [`fof/default-user-preferences`](https://github.com/FriendsOfFlarum/default-user-preferences) (100% complete)
