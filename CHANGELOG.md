@@ -26,7 +26,7 @@ CHANGELOG
 * [`fof/disposable-emails`](https://github.com/FriendsOfFlarum/disposable-emails) (100% complete)
 * [`fof/first-post-approval`](https://github.com/FriendsOfFlarum/first-post-approval) (100% complete)
 * [`fof/formatting`](https://github.com/FriendsOfFlarum/formatting) (100% complete)
-* [`fof/horizon`](https://github.com/FriendsOfFlarum/horizon) (100% complete)
+* [`fof/horizon`](https://github.com/FriendsOfFlarum/horizon) (93% complete)
 * [`fof/ignore-users`](https://github.com/FriendsOfFlarum/ignore-users) (100% complete)
 * [`fof/links`](https://github.com/FriendsOfFlarum/links) (100% complete)
 * [`fof/masquerade`](https://github.com/FriendsOfFlarum/masquerade) (100% complete)
