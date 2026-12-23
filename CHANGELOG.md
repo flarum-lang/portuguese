@@ -35,7 +35,7 @@ CHANGELOG
 * [`fof/pages`](https://github.com/FriendsOfFlarum/pages) (97% complete)
 * [`fof/pwa`](https://github.com/FriendsOfFlarum/pwa) (86% complete)
 * [`fof/secure-https`](https://github.com/FriendsOfFlarum/secure-https) (33% complete)
-* [`fof/seo`](https://github.com/FriendsOfFlarum/seo) (78% complete)
+* [`fof/seo`](https://github.com/FriendsOfFlarum/seo) (76% complete)
 * [`fof/share-social`](https://github.com/FriendsOfFlarum/share-social) (100% complete)
 * [`fof/signature`](https://github.com/FriendsOfFlarum/signature) (100% complete)
 * [`huseyinfiliz/flarum-diff`](https://github.com/huseyinfiliz/flarum-diff) (100% complete)
