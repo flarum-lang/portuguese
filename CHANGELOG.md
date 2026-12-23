@@ -2,6 +2,85 @@ CHANGELOG
 =========
 
 
+2.0.3 (2026-12-23)
+------------------
+
+**General changes**:
+
+* Updated Flarum core translations (363 added).
+* Updated validation translations (110 added).
+
+
+**Added support for new extensions**:
+
+* [`acpl/mobile-tab`](https://github.com/android-com-pl/mobile-tab) (95% complete)
+* [`dashzeveg/flarum-ads-manager`](https://github.com/dashzeveg/flarum-ads-manager) (100% complete)
+* [`ernestdefoe/velvet-rope`](https://github.com/ernestdefoe/velvet-rope) (100% complete)
+* [`flarum/audit`](https://github.com/flarum/audit) (91% complete)
+* [`flarum/realtime`](https://github.com/flarum/realtime) (77% complete)
+* [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (84% complete)
+* [`fof/ban-ips`](https://github.com/FriendsOfFlarum/ban-ips) (98% complete)
+* [`fof/default-group`](https://github.com/FriendsOfFlarum/default-group) (100% complete)
+* [`fof/default-user-preferences`](https://github.com/FriendsOfFlarum/default-user-preferences) (100% complete)
+* [`fof/discussion-thumbnail`](https://github.com/FriendsOfFlarum/discussion-thumbnail) (100% complete)
+* [`fof/disposable-emails`](https://github.com/FriendsOfFlarum/disposable-emails) (100% complete)
+* [`fof/first-post-approval`](https://github.com/FriendsOfFlarum/first-post-approval) (100% complete)
+* [`fof/formatting`](https://github.com/FriendsOfFlarum/formatting) (100% complete)
+* [`fof/horizon`](https://github.com/FriendsOfFlarum/horizon) (93% complete)
+* [`fof/ignore-users`](https://github.com/FriendsOfFlarum/ignore-users) (100% complete)
+* [`fof/links`](https://github.com/FriendsOfFlarum/links) (100% complete)
+* [`fof/masquerade`](https://github.com/FriendsOfFlarum/masquerade) (100% complete)
+* [`fof/merge-discussions`](https://github.com/FriendsOfFlarum/merge-discussions) (100% complete)
+* [`fof/move-posts`](https://github.com/FriendsOfFlarum/move-posts) (100% complete)
+* [`fof/pages`](https://github.com/FriendsOfFlarum/pages) (97% complete)
+* [`fof/pwa`](https://github.com/FriendsOfFlarum/pwa) (86% complete)
+* [`fof/secure-https`](https://github.com/FriendsOfFlarum/secure-https) (33% complete)
+* [`fof/seo`](https://github.com/FriendsOfFlarum/seo) (76% complete)
+* [`fof/share-social`](https://github.com/FriendsOfFlarum/share-social) (100% complete)
+* [`fof/signature`](https://github.com/FriendsOfFlarum/signature) (100% complete)
+* [`huseyinfiliz/flarum-diff`](https://github.com/huseyinfiliz/flarum-diff) (100% complete)
+* [`huseyinfiliz/stickiest`](https://github.com/huseyinfiliz/stickiest) (100% complete)
+* [`ianm/follow-users`](https://github.com/imorland/follow-users) (91% complete)
+* [`ianm/html-head`](https://github.com/imorland/html-head) (88% complete)
+* [`ianm/twofactor`](https://github.com/imorland/flarum-ext-twofactor) (61% complete)
+* [`tapao/auto-ai-moderation`](https://github.com/Tapao-NonSen/Auto-AI-Moderation) (100% complete)
+
+
+**Updated translations for extensions**:
+
+* [`flarum/approval`](https://github.com/flarum/approval) (2 added, 100% complete)
+* [`flarum/extension-manager`](https://github.com/flarum/extension-manager) (127 added, 7% complete)
+* [`flarum/flags`](https://github.com/flarum/flags) (3 added, 96% complete)
+* [`flarum/gdpr`](https://github.com/flarum/gdpr) (91 added, 89% complete)
+* [`flarum/lock`](https://github.com/flarum/lock) (3 added, 100% complete)
+* [`flarum/mentions`](https://github.com/flarum/mentions) (8 added, 83% complete)
+* [`flarum/nicknames`](https://github.com/flarum/nicknames) (2 added, 83% complete)
+* [`flarum/sticky`](https://github.com/flarum/sticky) (8 added, 78% complete)
+* [`flarum/subscriptions`](https://github.com/flarum/subscriptions) (5 added, 87% complete)
+* [`flarum/suspend`](https://github.com/flarum/suspend) (18 added, 100% complete)
+* [`flarum/tags`](https://github.com/flarum/tags) (15 added, 89% complete)
+* [`fof/analytics`](https://github.com/FriendsOfFlarum/analytics) (10 added, 100% complete)
+* [`fof/byobu`](https://github.com/FriendsOfFlarum/byobu) (33 added, 98% complete)
+* [`fof/follow-tags`](https://github.com/FriendsOfFlarum/follow-tags) (46 added, 100% complete)
+* [`fof/moderator-notes`](https://github.com/FriendsOfFlarum/moderator-notes) (1 added, 100% complete)
+* [`fof/moderator-warnings`](https://github.com/FriendsOfFlarum/moderator-warnings) (12 added, 100% complete)
+* [`fof/oauth`](https://github.com/FriendsOfFlarum/oauth) (35 added, 98% complete)
+* [`fof/polls`](https://github.com/FriendsOfFlarum/polls) (59 added, 100% complete)
+* [`fof/profile-image-crop`](https://github.com/FriendsOfFlarum/profile-image-crop) (7 added, 100% complete)
+* [`fof/pwned-passwords`](https://github.com/FriendsOfFlarum/pwned-passwords) (3 added, 100% complete)
+* [`fof/reactions`](https://github.com/FriendsOfFlarum/reactions) (25 added, 95% complete)
+* [`fof/sitemap`](https://github.com/FriendsOfFlarum/sitemap) (17 added, 37% complete)
+* [`fof/split`](https://github.com/FriendsOfFlarum/split) (5 added, 100% complete)
+* [`fof/terms`](https://github.com/FriendsOfFlarum/terms) (48 added, 100% complete)
+* [`fof/upload`](https://github.com/FriendsOfFlarum/upload) (236 added, 99% complete)
+* [`fof/user-bio`](https://github.com/FriendsOfFlarum/user-bio) (13 added, 100% complete)
+* [`fof/username-request`](https://github.com/FriendsOfFlarum/username-request) (78 added, 91% complete)
+* [`fof/webhooks`](https://github.com/FriendsOfFlarum/webhooks) (78 added, 100% complete)
+
+
+All changes: [2.0.2...2.0.3](https://github.com/flarum-lang/portuguese/compare/2.0.2...2.0.3).
+
+
 2.0.2 (2026-11-23)
 ------------------
 
