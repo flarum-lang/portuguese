@@ -29,6 +29,11 @@ flarum-messages:
       recipient_groups_label: 'Grupos que podem receber mensagens'
   email:
     message_received:
+      group_subject: '{user_display_name} enviou-lhe uma mensagem e {count, plural, one {# other} other {# others}}'
+      html:
+        body: "{user_display_name} enviou-lhe uma [nova mensagem]({url}).\n\nNão voltará a receber e-mails sobre esta conversa até a ter lido.\n"
+      plain:
+        body: "{user_display_name} enviou-lhe uma nova mensagem.\n\n{url}\n\n---\n\n{content}\n\n---\n\nNão voltará a receber e-mails sobre esta conversa até a ter lido.\n"
       subject: '{user_display_name} enviou-lhe uma mensagem'
   forum:
     add_members_modal:
@@ -162,3 +167,5 @@ flarum-messages:
       cannot_reply_text: 'Este utilizador não pode responder'
       refuses_new_messages_text: 'Este utilizador não aceita novas mensagens'
       send_message_button: 'Enviar uma mensagem'
+  lib:
+    too_many_groups_message: 'Uma mensagem pode ser enviada para, no máximo, {count} grupos.'
