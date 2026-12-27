@@ -27,6 +27,9 @@ flarum-messages:
       max_recipients_label: 'Destinatários por mensagem'
       recipient_groups_help: 'Os remetentes com permissão para iniciar conversas com grupos podem selecionar esses grupos. Por predefinição, apenas os administradores possuem essa permissão. Desativar um grupo aqui não o remove das conversas existentes. Qualquer pessoa que possa gerir os membros de um grupo pode conceder acesso ao histórico completo da conversa.'
       recipient_groups_label: 'Grupos que podem receber mensagens'
+  email:
+    message_received:
+      subject: '{user_display_name} enviou-lhe uma mensagem'
   forum:
     add_members_modal:
       title: 'Adicionar pessoas a esta conversa'
@@ -118,3 +121,44 @@ flarum-messages:
         user_left_text: '{username} saiu da conversa'
         users_added_text: '{username} adicionou {users}'
         users_removed_text: '{username} removeu {users}'
+      title: Mensagens
+    notifications:
+      message_liked_text: '{username} gostou da sua mensagem'
+      message_received_text: 'Notificação de mensagem recebida de {user}'
+    read_by_modal:
+      title: 'Lido por'
+    recipient_selection_modal:
+      cannot_reply_text: 'Não é possível responder a mensagens'
+      groups_heading: Grupos
+      groups_help: 'Os membros atuais e futuros destes grupos podem ler toda a conversa. Até 10 grupos.'
+      refuses_new_messages_text: 'Não aceita novas mensagens'
+      title: 'Selecione os destinatários desta mensagem'
+    rename_dialog_modal:
+      help_text: 'Todos na conversa veem este nome. Deixe em branco para, em vez disso, mostrar quem participa.'
+      name_label: Nome
+      submit_button: Guardar
+      title: 'Mudar o nome da conversa'
+    report_message:
+      confirmation_message: 'Obrigado por denunciar esta mensagem. Os nossos moderadores irão analisar a situação.'
+      include_context_help: 'Os moderadores também verão até {count} mensagens antes e depois desta, mas nunca o resto da conversa.'
+      include_context_label: 'Partilhe as mensagens relacionadas com o assunto'
+      message_only_help: 'Os moderadores verão apenas esta mensagem. Não conseguem abrir a conversa.'
+      reason_inappropriate_text: 'Esta mensagem é ofensiva, abusiva ou viola as nossas <a>diretrizes da comunidade</a>.'
+      reason_inappropriate_text_no_guidelines: 'Esta mensagem é ofensiva ou abusiva.'
+      reason_other_placeholder: 'Por favor, diga aos nossos moderadores o que está errado'
+      reason_spam_text: 'Esta mensagem é uma publicidade.'
+      submit_button: 'Denunciar mensagem'
+      title: 'Denunciar mensagem'
+    search_source:
+      conversation_with: 'Conversa com {username}'
+      heading: Mensagens
+    settings:
+      notify_message_liked_label: 'Alguém gosta de uma das minhas mensagens'
+      notify_message_received_label: 'Alguém me enviou uma mensagem'
+      privacy_disclose_read_receipts_label: 'Mostrar aos outros quando eu li as suas mensagens (e ver quando eles leram as minhas)'
+      privacy_refuse_new_messages_help: 'A equipa do fórum ainda lhe pode enviar mensagens, e as conversas em que já participa continuam.'
+      privacy_refuse_new_messages_label: 'Não permitir que outros iniciem conversas privadas comigo'
+    user_controls:
+      cannot_reply_text: 'Este utilizador não pode responder'
+      refuses_new_messages_text: 'Este utilizador não aceita novas mensagens'
+      send_message_button: 'Enviar uma mensagem'
