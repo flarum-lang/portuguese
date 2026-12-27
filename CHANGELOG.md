@@ -2,6 +2,22 @@ CHANGELOG
 =========
 
 
+2.0.4 (XXXX-XX-XX)
+------------------
+
+**General changes**:
+
+* Updated Flarum core translations (30 added, 3 changed).
+
+
+**Added support for new extensions**:
+
+* [`flarum/messages`](https://github.com/flarum/messages) (7% complete)
+
+
+All changes: [2.0.3...2.0.4](https://github.com/flarum-lang/portuguese/compare/2.0.3...2.0.4).
+
+
 2.0.3 (2026-12-23)
 ------------------
 
