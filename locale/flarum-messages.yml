@@ -79,3 +79,42 @@ flarum-messages:
         read_by_everyone_tooltip: 'Lido por todos'
         read_by_some_tooltip: 'Lido por {count} de {total}'
         read_tooltip: Ler
+        sent_tooltip: Enviado
+    message_controls:
+      delete_confirmation: 'Tem a certeza de que pretende eliminar esta mensagem? Pode ser restaurada.'
+      delete_forever_confirmation: 'Tem a certeza de que pretende eliminar esta mensagem permanentemente? Esta ação não pode ser desfeita.'
+      report_button: Denunciar
+    message_flag_modal:
+      dismiss_button: 'Dispensar denúncia'
+      edited_text: (editado)
+      privacy_text: 'Não é possível abrir esta conversa. Estas são as mensagens que os seus denunciantes optaram por partilhar, tal como as leram quando fizeram a denúncia.'
+      reported_by_text: 'Denunciado por {username} {time}'
+      reported_by_with_reason_text: 'Denunciado por {username} como {reason} {time}'
+      reported_label: Denunciado
+      show_copy_button: 'Mostra o que partilharam ({count, plural, one {# message} other {# messages}})'
+      title: 'Mensagem denunciada'
+    message_flags:
+      empty_text: 'Nenhuma mensagem denunciada'
+      item_text: '{username} numa conversa privada'
+      title: 'Mensagens denunciadas'
+    messages_page:
+      cannot_send_message_button: 'Não é possível enviar uma mensagem'
+      empty_text: 'Sem novas mensagens'
+      hero:
+        subtitle: 'As suas conversas privadas com outros utilizadores'
+        title: Mensagens
+      mark_all_as_read_tooltip: 'Marcar tudo como lido'
+      no_dialog_text: 'Escolha uma conversa para a ler'
+      refresh_tooltip: Atualizar
+      send_message_button: 'Enviar uma mensagem'
+      stream:
+        groups_added_text: '{username} adicionou {groups}'
+        groups_removed_text: '{username} removeu {groups}'
+        load_next_button: 'Carregar mensagens seguintes'
+        load_previous_button: 'Carregar mensagens anteriores'
+        name_removed_text: '{username} removeu o nome da conversa'
+        renamed_text: '{username} deu à conversa o nome “{name}”'
+        start_of_the_conversation: 'Início da conversa'
+        user_left_text: '{username} saiu da conversa'
+        users_added_text: '{username} adicionou {users}'
+        users_removed_text: '{username} removeu {users}'
