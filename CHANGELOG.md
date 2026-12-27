@@ -12,7 +12,7 @@ CHANGELOG
 
 **Added support for new extensions**:
 
-* [`flarum/messages`](https://github.com/flarum/messages) (50% complete)
+* [`flarum/messages`](https://github.com/flarum/messages) (70% complete)
 
 
 All changes: [2.0.3...2.0.4](https://github.com/flarum-lang/portuguese/compare/2.0.3...2.0.4).
