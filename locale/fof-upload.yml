@@ -142,7 +142,7 @@ fof-upload:
         max_width: 'Largura máxima da miniatura (px)'
         quality: 'Qualidade da miniatura'
         title: 'Miniaturas de imagens'
-        toggle: 'Gerar miniaturas no upload'
+        toggle: 'Gerar miniaturas no carregamento'
         webp_toggle: 'Codificar miniaturas em WebP (recomendado, ~30% menores)'
       watermark:
         file: 'Carregue a sua imagem de marca de água'
@@ -177,7 +177,7 @@ fof-upload:
       files: Ficheiros
       images: Imagens
       storage: Armazenamento
-      unsaved_changes: 'Esta separador tem alterações não guardadas'
+      unsaved_changes: 'Este separador tem alterações não guardadas'
       unsaved_hint: 'Tem alterações por guardar.'
     templates:
       bbcode-image: 'Modelo de imagem em BBCode'
