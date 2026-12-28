@@ -20,7 +20,8 @@ CHANGELOG
 * [`flarum/flags`](https://github.com/flarum/flags) (1 added, 18 changed, 100% complete)
 * [`flarum/likes`](https://github.com/flarum/likes) (4 added, 8 changed, 100% complete)
 * [`flarum/mentions`](https://github.com/flarum/mentions) (7 added, 17 changed, 100% complete)
-* [`flarum/tags`](https://github.com/flarum/tags) (3 added, 9 changed, 92% complete)
+* [`flarum/tags`](https://github.com/flarum/tags) (9 added, 37 changed, 100% complete)
+* [`fof/upload`](https://github.com/FriendsOfFlarum/upload) (1 changed, 99% complete)
 
 
 All changes: [2.0.3...2.0.4](https://github.com/flarum-lang/portuguese/compare/2.0.3...2.0.4).
