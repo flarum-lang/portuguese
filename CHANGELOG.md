@@ -17,7 +17,10 @@ CHANGELOG
 
 **Updated translations for extensions**:
 
-* [`flarum/flags`](https://github.com/flarum/flags) (1 added, 11 changed, 100% complete)
+* [`flarum/flags`](https://github.com/flarum/flags) (1 added, 18 changed, 100% complete)
+* [`flarum/likes`](https://github.com/flarum/likes) (4 added, 8 changed, 100% complete)
+* [`flarum/mentions`](https://github.com/flarum/mentions) (7 added, 17 changed, 100% complete)
+* [`flarum/tags`](https://github.com/flarum/tags) (3 added, 6 changed, 92% complete)
 
 
 All changes: [2.0.3...2.0.4](https://github.com/flarum-lang/portuguese/compare/2.0.3...2.0.4).
