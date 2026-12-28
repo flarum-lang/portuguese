@@ -2,6 +2,36 @@
 # Use https://weblate.rob006.net/projects/flarum2/flarum-messages/pt/ for translation.
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
+core:
+  email:
+    notification:
+      types:
+        messageReceived: 'Mensagens enviadas para si'
+flarum-audit:
+  lib:
+    browser:
+      dialog:
+        group_added: 'Grupo {group_id} adicionado a uma conversa privada'
+        group_posted: 'Enviou uma mensagem privada para o grupo {group_id}'
+        group_removed: 'Grupo {group_id} removido de uma conversa privada'
+        group_started: 'Iniciou uma conversa privada com o grupo {group_id}'
+        member_added: 'Adicionou {username} a uma conversa privada'
+        member_removed: 'Removeu {username} de uma conversa privada'
+        message_deleted: 'Eliminou permanentemente uma mensagem privada de {username}'
+        message_edited: 'Editou uma mensagem privada de {username}'
+        message_flagged: 'Denunciou uma mensagem privada de {username}'
+        message_flags_dismissed: 'Dispensou denúncias de uma mensagem privada de {username}'
+        message_hidden: 'Eliminou uma mensagem privada de {username}'
+        message_restored: 'Restaurou uma mensagem privada de {username}'
+        posted: 'Enviou uma mensagem privada a {username}'
+        started: 'Iniciou uma conversa privada com {username}'
+flarum-gdpr:
+  lib:
+    data:
+      messages:
+        anonymize_description: 'Os endereços a partir dos quais as suas mensagens privadas foram enviadas, bem como o ponto até onde leu cada conversa, são removidos. As mensagens permanecem.'
+        delete_description: 'As suas mensagens privadas são eliminadas, juntamente com quaisquer cópias das mesmas em denúncias enviadas aos moderadores.'
+        export_description: 'As suas mensagens privadas, com a indicação de quando foram enviadas e a partir de que endereço.'
 flarum-messages:
   admin:
     permissions:
@@ -29,7 +59,7 @@ flarum-messages:
       recipient_groups_label: 'Grupos que podem receber mensagens'
   email:
     message_received:
-      group_subject: '{user_display_name} enviou-lhe uma mensagem e {count, plural, one {# other} other {# others}}'
+      group_subject: '{user_display_name} enviou-lhe uma mensagem e {count, plural, one {# outra pessoa} other {# outras pessoas}}'
       html:
         body: "{user_display_name} enviou-lhe uma [nova mensagem]({url}).\n\nNão voltará a receber e-mails sobre esta conversa até a ter lido.\n"
       plain:
@@ -50,8 +80,12 @@ flarum-messages:
       title: 'Nova mensagem'
       to: 'Para:'
     composer_edit:
+      discard_confirmation: '=> core.forum.composer_edit.discard_confirmation'
+      submit_button: '=> core.ref.save_changes'
       title: 'Editar mensagem'
     dialog_list:
+      group_last_message_preview: '{username}: {content}'
+      load_more_button: '=> core.ref.load_more'
       mark_as_read_tooltip: 'Marcar como lido'
       own_last_message_preview: 'Tu: {content}'
       title: Mensagens
@@ -73,6 +107,7 @@ flarum-messages:
         remove_confirmation: 'Remover {name} desta conversa? Essa pessoa deixará de a ver e de ser notificada sobre novas mensagens, a menos que alguém a adicione novamente. O que ela escreveu permanece.'
         title: 'Detalhes da conversa'
       leave_confirmation: 'Sair desta conversa? Deixará de a ver e de ser notificado sobre novas mensagens nela. O que escreveu permanece visível para os outros.'
+      members_button: '{count, plural, one {# membro} other {# membros}}'
     header:
       dropdown_tooltip: Mensagens
     index:
@@ -83,15 +118,21 @@ flarum-messages:
       oldest_button: Antigas
     message:
       deleted_text: 'Esta mensagem foi eliminada.'
+      edited_text: '=> core.forum.post.edited_text'
+      edited_tooltip: '=> core.forum.post.edited_tooltip'
       read_status:
         read_by_everyone_tooltip: 'Lido por todos'
         read_by_some_tooltip: 'Lido por {count} de {total}'
         read_tooltip: Ler
         sent_tooltip: Enviado
     message_controls:
+      delete_button: '=> core.ref.delete'
       delete_confirmation: 'Tem a certeza de que pretende eliminar esta mensagem? Pode ser restaurada.'
+      delete_forever_button: '=> core.ref.delete_forever'
       delete_forever_confirmation: 'Tem a certeza de que pretende eliminar esta mensagem permanentemente? Esta ação não pode ser desfeita.'
+      edit_button: '=> core.ref.edit'
       report_button: Denunciar
+      restore_button: '=> core.ref.restore'
     message_flag_modal:
       dismiss_button: 'Dispensar denúncia'
       edited_text: (editado)
@@ -99,11 +140,12 @@ flarum-messages:
       reported_by_text: 'Denunciado por {username} {time}'
       reported_by_with_reason_text: 'Denunciado por {username} como {reason} {time}'
       reported_label: Denunciado
-      show_copy_button: 'Mostra o que partilharam ({count, plural, one {# message} other {# messages}})'
+      show_copy_button: 'Mostrar o que partilharam ({count, plural, one {# mensagem} other {# mensagens}})'
       title: 'Mensagem denunciada'
     message_flags:
       empty_text: 'Nenhuma mensagem denunciada'
       item_text: '{username} numa conversa privada'
+      load_more_button: '=> core.ref.load_more'
       title: 'Mensagens denunciadas'
     messages_page:
       cannot_send_message_button: 'Não é possível enviar uma mensagem'
@@ -123,6 +165,7 @@ flarum-messages:
         name_removed_text: '{username} removeu o nome da conversa'
         renamed_text: '{username} deu à conversa o nome “{name}”'
         start_of_the_conversation: 'Início da conversa'
+        time_lapsed_text: '=> core.forum.post_stream.time_lapsed_text'
         user_left_text: '{username} saiu da conversa'
         users_added_text: '{username} adicionou {users}'
         users_removed_text: '{username} removeu {users}'
@@ -145,6 +188,7 @@ flarum-messages:
       title: 'Mudar o nome da conversa'
     report_message:
       confirmation_message: 'Obrigado por denunciar esta mensagem. Os nossos moderadores irão analisar a situação.'
+      dismiss_button: '=> core.ref.okay'
       include_context_help: 'Os moderadores também verão até {count} mensagens antes e depois desta, mas nunca o resto da conversa.'
       include_context_label: 'Partilhe as mensagens relacionadas com o assunto'
       message_only_help: 'Os moderadores verão apenas esta mensagem. Não conseguem abrir a conversa.'
@@ -168,8 +212,25 @@ flarum-messages:
       refuses_new_messages_text: 'Este utilizador não aceita novas mensagens'
       send_message_button: 'Enviar uma mensagem'
   lib:
+    add_yourself_message: 'Não te podes adicionar a uma conversa.'
+    cannot_bring_back_message: 'Apenas quem iniciou a conversa, ou um moderador, pode trazer de volta alguém que a tenha abandonado ou que tenha sido removido.'
     cannot_remove_administrator_message: 'Apenas um moderador pode remover administradores de uma conversa.'
     cannot_remove_member_message: 'Apenas um moderador pode efetuar esta alteração aos participantes da conversa.'
+    dialog:
+      group_title: '{names}{others, plural, =0 {} other { +#}}'
+      private_group_title: 'Conversa privada'
+      title: 'Enviar mensagem a {username}'
     groups_unavailable_message: 'Estes grupos não podem receber mensagens.'
+    no_other_members_message: 'Não há mais ninguém nesta conversa.'
     not_members_message: 'Apenas quem está na conversa pode ser retirado dela.'
+    recipient_cannot_reply_message: '{username} não pode responder a mensagens.'
+    recipient_refuses_message: '{username} não aceita novas mensagens.'
+    recipient_unavailable_message: '{username} não consegue receber mensagens.'
+    remove_yourself_message: 'Saia da conversa para se retirar dela.'
     too_many_groups_message: 'Uma mensagem pode ser enviada para, no máximo, {count} grupos.'
+    too_many_recipients_message: '{count, plural, one {Uma mensagem só pode ser enviada para um membro.} other {Uma mensagem pode ser enviada para, no máximo, # membros.}}'
+flarum-statistics:
+  admin:
+    statistics:
+      dialog_replies_heading: 'MP respondidas'
+      dialogs_heading: 'MP iniciadas'
